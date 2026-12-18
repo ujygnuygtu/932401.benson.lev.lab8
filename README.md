@@ -181,3 +181,16 @@ http://localhost:3000
 ```text
 GET /api/ads?category=Электроника&minPrice=1000&maxPrice=50000
 ```
+## Демонстрация приложения
+
+### Главная страница
+<img width="1920" height="956" alt="web главная страница" src="https://github.com/user-attachments/assets/b857df1f-ef82-46c7-b557-ad5cf507e28e" />
+
+### Модальное окно создания объявления
+<img width="1920" height="957" alt="модальное окно" src="https://github.com/user-attachments/assets/8ba98942-e8ef-481c-96ab-1b2807d39b17" />
+
+### Демонстрация работы фильтров
+<img width="1920" height="953" alt="фильтры" src="https://github.com/user-attachments/assets/22834f0b-4a62-4beb-b9c7-932749ec9a30" />
+
+
+
